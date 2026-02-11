@@ -346,12 +346,12 @@ export default function EarlyAccessPage() {
                   transition={{ delay: 1.2, duration: 0.8 }}
                 >
                   <p className="text-cream/50 text-sm leading-relaxed max-w-sm mx-auto mb-10">
-                    This early access flow is part of a{" "}
+                    This is a{" "}
                     <span className="text-cream/80 font-medium">
                       concept build
                     </span>{" "}
-                    — a demonstration of what enterprise frontend engineering
-                    looks like when every detail is intentional.
+                    — a small project I put together to explore what a
+                    thoughtful, detail-oriented frontend can feel like.
                   </p>
                 </motion.div>
 

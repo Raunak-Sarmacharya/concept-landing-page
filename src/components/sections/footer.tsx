@@ -29,13 +29,12 @@ export function Footer() {
           </div>
           <nav className="flex flex-wrap justify-center gap-7 text-[0.8rem] text-cream/40">
             {links.map((link) => (
-              <a
+              <span
                 key={link.label}
-                href={link.href}
-                className="relative hover:text-cream/80 transition-colors duration-200 after:content-[''] after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-px after:bg-burnt/60 after:transition-all after:duration-300 hover:after:w-full"
+                className="relative cursor-default hover:text-cream/80 transition-colors duration-200 after:content-[''] after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-px after:bg-burnt/60 after:transition-all after:duration-300 hover:after:w-full"
               >
                 {link.label}
-              </a>
+              </span>
             ))}
           </nav>
         </div>
